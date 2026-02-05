@@ -13,7 +13,4 @@ This project addresses the challenge of Doppler-induced distortion in 5G/6G vehi
 - `notebooks/`: Contains the AI training process and BER performance evaluation.
 - `models/`: Contains the trained H5 model.
 
-## Team Members
-- Member 1: [Name] - Physical Layer Simulation
-- Member 2: [Name] - Deep Learning Implementation
-- Member 3: [Name] - Performance Analysis & Documentation
+
